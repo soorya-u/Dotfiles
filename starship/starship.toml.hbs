@@ -165,7 +165,7 @@ style = '214'
 disabled = false
 
 [custom.gh]
-command = "grep 'user:' ~/.config/gh/hosts.yml | head -n1 | awk '{print $2}'"
+command = "gh config get -h github.com user"
 when = true
 style = '15'
 symbol = '󰊤 '
