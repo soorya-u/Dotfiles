@@ -1,7 +1,7 @@
 [tools]
 claude = "latest"
-gh = "latest"
 "github:SuperCuber/dotter" = "latest"
+"github:cli/cli" = "latest"
 
 [settings]
 pin = true
