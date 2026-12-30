@@ -1,2 +1,4 @@
 [powershell.files]
 "profile.ps1" = { target = "~/Documents/PowerShell/Microsoft.PowerShell_profile.ps1", type = "symbolic" }
+# Rendered from theme variables. Lands next to the other scripts that the profile sources.
+"scripts/powershell/setters.ps1.hbs" = { target = "~/.dotfiles/scripts/powershell/setters.ps1", type = "template" }

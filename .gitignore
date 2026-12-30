@@ -4,3 +4,6 @@
 
 # rendered by dotter from scripts/shell/extras.sh.hbs
 scripts/shell/extras.sh
+
+# rendered by dotter from scripts/powershell/setters.ps1.hbs
+scripts/powershell/setters.ps1

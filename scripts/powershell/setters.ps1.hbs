@@ -1,0 +1,21 @@
+# Syntax Highlighting (rendered from theme variables; edit this .hbs, not setters.ps1)
+
+# Theme styles use zsh notation: fg=<0-255> or fg=<color name>
+function ConvertTo-Ansi($style) {
+    $color = $style -replace '^fg='
+    $names = @('black', 'red', 'green', 'yellow', 'blue', 'magenta', 'cyan', 'white')
+    $index = $names.IndexOf($color)
+    if ($index -lt 0) { $index = [int]$color }
+    "`e[38;5;${index}m"
+}
+
+Set-PSReadLineOption -Colors @{
+    Command   = ConvertTo-Ansi '{{syntax_command}}'
+    Keyword   = ConvertTo-Ansi '{{syntax_keyword}}'
+    Parameter = ConvertTo-Ansi '{{syntax_option}}'
+    String    = ConvertTo-Ansi '{{syntax_string}}'
+    Variable  = ConvertTo-Ansi '{{syntax_variable}}'
+    Error     = ConvertTo-Ansi '{{syntax_unknown}}'
+}
+
+$PSStyle.FileInfo.Directory = "`e[3m"

@@ -69,9 +69,9 @@ zed_buffer_font_size = 15
 # zsh-syntax-highlighting styles (full ZSH_HIGHLIGHT_STYLES values)
 syntax_accent = "fg=196"     # alias, builtin, precommand
 syntax_unknown = "fg=196"   # unknown-token
-syntax_keyword = "fg=blue"   # reserved-word, function
-syntax_command = "fg=255"   # command, hashed-command
+syntax_keyword = "fg=160"    # reserved-word, function
+syntax_command = "fg=196"   # command, hashed-command
 syntax_path = "fg=white"
 syntax_option = "fg=203"     # single/double hyphen options
-syntax_string = "fg=63"     # quotes, globbing
+syntax_string = "fg=217"    # quotes, globbing
 syntax_variable = "fg=9" # dollar/back double-quoted
