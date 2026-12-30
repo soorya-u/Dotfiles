@@ -1,0 +1,2 @@
+[hypr.files]
+"hypr/bindings.lua" = { target = "~/.config/hypr/bindings.lua", type = "symbolic" }
