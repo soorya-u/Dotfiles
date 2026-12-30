@@ -1,0 +1,2 @@
+[mise.files]
+"mise/config.toml" = { target = "~/.config/mise/config.toml", type = "symbolic" }

@@ -1,0 +1,9 @@
+[tools]
+claude = "latest"
+gh = "latest"
+"github:SuperCuber/dotter" = "latest"
+
+[settings]
+pin = true
+
+[settings.upgrade]

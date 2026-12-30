@@ -1,6 +1,7 @@
 # Shared settings only.
 #   include/apps/    what gets linked or rendered, per app (OS told apart with `if`)
 #   include/themes/  colors, symbols and fonts; every theme defines the package `theme`
+#   include/packages/  what gets linked for command-line package managers
 #   local.toml       per machine, untracked: includes, packages, identity
 # See local.example.toml.
 

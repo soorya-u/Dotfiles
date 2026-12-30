@@ -22,12 +22,13 @@ packages = ["theme", "powershell", "starship", "git", "ssh"]
 #   ".dotter/include/apps/starship.toml",
 #   ".dotter/include/apps/ghostty.toml",
 #   ".dotter/include/apps/zed.toml",
+#   ".dotter/include/packages/mise.toml",
 #   ".dotter/include/apps/hypr.toml",
 #   ".dotter/include/apps/git.toml",
 #   ".dotter/include/apps/ssh.toml",
 #   ".dotter/include/themes/ophidian.toml",
 # ]
-# packages = ["theme", "zsh", "environment", "starship", "ghostty", "zed", "hypr", "git", "ssh"]
+# packages = ["theme", "zsh", "environment", "starship", "ghostty", "zed", "mise", "hypr", "git", "ssh"]
 
 [files]
 
