@@ -1,0 +1,4 @@
+[zsh.files]
+zshrc = { target = "~/.zshrc", type = "symbolic" }
+# Rendered from theme variables. Lands next to the other shell scripts that zshrc sources.
+"scripts/shell/extras.sh.hbs" = { target = "~/.dotfiles/scripts/shell/extras.sh", type = "template" }

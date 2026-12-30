@@ -1,0 +1,2 @@
+[ssh.files]
+"ssh/config.hbs" = { target = "~/.ssh/config", type = "template" }

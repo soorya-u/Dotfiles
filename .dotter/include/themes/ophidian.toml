@@ -1,0 +1,77 @@
+# Theme: ophidian - orange
+[theme.variables]
+theme_name = "ophidian"
+primary_color = 202
+directory_style = 214
+os_symbol = ''
+font_family = "JetBrainsMono Nerd Font"
+font_size = 11
+
+background = "#171310"
+foreground = "#e6ddd3"
+cursor_color = "#ffaf00"
+cursor_text = "#171310"
+selection_background = "#4a3320"
+selection_foreground = "#f4ece4"
+# Base16 palette (named like Omarchy colors.toml). Ghostty and the Zed theme both read these.
+color0 = "#2b2521"
+color1 = "#e0554f"
+color2 = "#8fb573"
+color3 = "#ffaf00"
+color4 = "#d7875f"
+color5 = "#c678a8"
+color6 = "#5fb3a1"
+color7 = "#d9cfc4"
+color8 = "#4a413a"
+color9 = "#ff6b5e"
+color10 = "#a9d18e"
+color11 = "#ffc233"
+color12 = "#ff5f00"
+color13 = "#d88ac0"
+color14 = "#7fd1c0"
+color15 = "#f4ece4"
+
+# Derived colors for the Zed theme, computed from the values above (same rules as nekron):
+# darker = background x0.72, lighter = background +7% toward foreground,
+# muted = foreground 75% / background 25%, NN = alpha NN%.
+appearance = "dark"
+accent = "#ff5f00"
+background_darker = "#110e0c"
+background_lighter = "#25211e"
+foreground_muted = "#b2aaa2"
+foreground_08 = "#e6ddd314"
+foreground_12 = "#e6ddd31e"
+foreground_18 = "#e6ddd32d"
+foreground_25 = "#e6ddd33f"
+foreground_35 = "#e6ddd359"
+accent_20 = "#ff5f0033"
+accent_40 = "#ff5f0066"
+color2_20 = "#8fb57333"
+color4_20 = "#d7875f33"
+color5_20 = "#c678a833"
+color6_20 = "#5fb3a133"
+ensured_red = "#e0554f"
+ensured_red_20 = "#e0554f33"
+ensured_red_40 = "#e0554f66"
+ensured_green = "#8fb573"
+ensured_green_20 = "#8fb57333"
+ensured_green_40 = "#8fb57366"
+ensured_yellow = "#ffaf00"
+ensured_yellow_20 = "#ffaf0033"
+ensured_yellow_40 = "#ffaf0066"
+
+# Zed: ships its own generated theme (zed/theme.json.hbs -> ~/.config/zed/themes/dotter.json)
+zed_theme = "Ophidian"
+zed_generate_theme = true
+zed_ui_font_size = 16
+zed_buffer_font_size = 15
+
+# zsh-syntax-highlighting styles (full ZSH_HIGHLIGHT_STYLES values)
+syntax_accent = "fg=202"     # alias, builtin, precommand
+syntax_unknown = "fg=202"   # unknown-token
+syntax_keyword = "fg=blue"   # reserved-word, function
+syntax_command = "fg=214"   # command, hashed-command
+syntax_path = "fg=white"
+syntax_option = "fg=178"     # single/double hyphen options
+syntax_string = "fg=63"     # quotes, globbing
+syntax_variable = "fg=9" # dollar/back double-quoted

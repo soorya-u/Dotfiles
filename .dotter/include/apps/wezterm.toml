@@ -1,0 +1,2 @@
+[wezterm.files]
+"wezterm/wezterm.lua" = { target = "~/.config/wezterm/wezterm.lua", type = "symbolic" }

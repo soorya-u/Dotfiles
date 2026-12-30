@@ -1,31 +1,8 @@
-[starship.files]
-"starship/starship.toml.hbs" = { target = "~/.config/starship.toml", type = "template" }
-
-[starship.variables]
-languages = ["nodejs", "python"]
-
-[vscode.files]
-"vscode/settings.json" = { target = "~/.config/Code/User/settings.json", type = "symbolic" }
-"vscode/keybindings.json" = { target = "~/.config/Code/User/keybindings.json", type = "symbolic" }
-
-[windsurf.files]
-"windsurf/settings.json" = { target = "~/.config/Windsurf/User/settings.json", type = "symbolic" }
-"windsurf/keybindings.json" = { target = "~/.config/Windsurf/User/keybindings.json", type = "symbolic" }
-
-[wezterm.files]
-"wezterm/wezterm.lua" = { target = "~/.config/wezterm/wezterm.lua", type = "symbolic" }
-
-[ssh.files]
-"ssh/config.hbs" = { target = "~/.ssh/config", type = "template" }
-
-[git.files]
-"git/.gitconfig.hbs" = { target = "~/.gitconfig", type = "template" }
-
-[zed.files]
-"zed/settings.json" = { target = "~/.config/zed/settings.json", type = "symbolic" }
-
-[packages.variables]
-has_work_github = false
+# Shared settings only.
+#   include/apps/    what gets linked or rendered, per app (OS told apart with `if`)
+#   include/themes/  colors, symbols and fonts; every theme defines the package `theme`
+#   local.toml       per machine, untracked: includes, packages, identity
+# See local.example.toml.
 
 [settings]
 default_target_type = "automatic"

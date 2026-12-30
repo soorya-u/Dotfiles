@@ -1,0 +1,77 @@
+# Theme: butcher - red
+[theme.variables]
+theme_name = "butcher"
+primary_color = 196
+directory_style = "bold 255"
+os_symbol = "\ue91e"
+font_family = "JetBrainsMono Nerd Font"
+font_size = 11
+
+background = "#0c0c0c"
+foreground = "#e8e8e8"
+cursor_color = "#ff3b30"
+cursor_text = "#0c0c0c"
+selection_background = "#4a1015"
+selection_foreground = "#f5f5f5"
+# Base16 palette (named like Omarchy colors.toml). Ghostty and the Zed theme both read these.
+color0 = "#1e1e1e"
+color1 = "#e60012"
+color2 = "#7fb069"
+color3 = "#e0a526"
+color4 = "#7c8db5"
+color5 = "#b05a8f"
+color6 = "#4fa3a5"
+color7 = "#d0d0d0"
+color8 = "#3a3a3a"
+color9 = "#ff3b30"
+color10 = "#95c97f"
+color11 = "#f5b942"
+color12 = "#9aa8d0"
+color13 = "#cf73a8"
+color14 = "#6fc4c6"
+color15 = "#f5f5f5"
+
+# Derived colors for the Zed theme, computed from the values above (same rules as nekron):
+# darker = background x0.72, lighter = background +7% toward foreground,
+# muted = foreground 75% / background 25%, NN = alpha NN%.
+appearance = "dark"
+accent = "#ff3b30"
+background_darker = "#090909"
+background_lighter = "#1b1b1b"
+foreground_muted = "#b1b1b1"
+foreground_08 = "#e8e8e814"
+foreground_12 = "#e8e8e81e"
+foreground_18 = "#e8e8e82d"
+foreground_25 = "#e8e8e83f"
+foreground_35 = "#e8e8e859"
+accent_20 = "#ff3b3033"
+accent_40 = "#ff3b3066"
+color2_20 = "#7fb06933"
+color4_20 = "#7c8db533"
+color5_20 = "#b05a8f33"
+color6_20 = "#4fa3a533"
+ensured_red = "#e60012"
+ensured_red_20 = "#e6001233"
+ensured_red_40 = "#e6001266"
+ensured_green = "#7fb069"
+ensured_green_20 = "#7fb06933"
+ensured_green_40 = "#7fb06966"
+ensured_yellow = "#e0a526"
+ensured_yellow_20 = "#e0a52633"
+ensured_yellow_40 = "#e0a52666"
+
+# Zed: ships its own generated theme (zed/theme.json.hbs -> ~/.config/zed/themes/dotter.json)
+zed_theme = "Butcher"
+zed_generate_theme = true
+zed_ui_font_size = 16
+zed_buffer_font_size = 15
+
+# zsh-syntax-highlighting styles (full ZSH_HIGHLIGHT_STYLES values)
+syntax_accent = "fg=196"     # alias, builtin, precommand
+syntax_unknown = "fg=196"   # unknown-token
+syntax_keyword = "fg=blue"   # reserved-word, function
+syntax_command = "fg=255"   # command, hashed-command
+syntax_path = "fg=white"
+syntax_option = "fg=203"     # single/double hyphen options
+syntax_string = "fg=63"     # quotes, globbing
+syntax_variable = "fg=9" # dollar/back double-quoted

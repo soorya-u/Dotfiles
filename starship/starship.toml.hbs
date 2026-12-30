@@ -1,24 +1,13 @@
 add_newline = true
 command_timeout = 1000
 format = """
-[╭╴](238)$os$directory$git_branch$git_status{{#each languages}}${{this}}{{/each}}${custom.gh}
+[╭╴](238)[{{ os_symbol }} ]({{ primary_color }})$directory$git_branch$git_status{{#each languages}}${{this}}{{/each}}${custom.gh}
 [╰─](238)$character"""
 
 [character]
 success_symbol = '[❯]({{ primary_color }})'
 error_symbol = '[❯]({{ primary_color }})'
 
-# ---
-
-[os]
-format = '[$symbol]({{ primary_color }}) '
-disabled = false
-
-[os.symbols]
-Windows = ''
-Arch = '󰣇'
-Ubuntu = ''
-Macos = '󰀵'
 
 # ---
 

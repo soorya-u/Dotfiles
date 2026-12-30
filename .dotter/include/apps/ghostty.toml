@@ -1,0 +1,2 @@
+[ghostty.files]
+"ghostty/config.hbs" = { target = "~/.config/ghostty/config", type = "template" }

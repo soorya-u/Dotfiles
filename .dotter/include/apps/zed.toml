@@ -1,0 +1,6 @@
+# Both files are rendered from theme variables, so they are copies, not symlinks.
+[zed.files]
+"zed/settings.json.hbs" = { target = "~/.config/zed/settings.json", type = "template" }
+# Only themes that define a palette (zed_generate_theme) ship their own Zed theme;
+# the others point `zed_theme` at a built-in one. The theme's name inside comes from `zed_theme`.
+"zed/theme.json.hbs" = { target = "~/.config/zed/themes/dotter.json", type = "template", if = "zed_generate_theme" }

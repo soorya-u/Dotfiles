@@ -1,0 +1,3 @@
+[environment.files]
+"environment.d/env.conf" = { target = "~/.config/environment.d/env.conf", type = "symbolic" }
+"environment.d/path.conf" = { target = "~/.config/environment.d/path.conf", type = "symbolic" }

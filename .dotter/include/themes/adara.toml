@@ -1,0 +1,77 @@
+# Theme: adara - blue
+[theme.variables]
+theme_name = "adara"
+primary_color = 12
+directory_style = "bold 153"
+os_symbol = ''
+font_family = "JetBrainsMono Nerd Font"
+font_size = 11
+
+background = "#0e1420"
+foreground = "#d6e2f0"
+cursor_color = "#5fafff"
+cursor_text = "#0e1420"
+selection_background = "#1f3354"
+selection_foreground = "#eaf2fb"
+# Base16 palette (named like Omarchy colors.toml). Ghostty and the Zed theme both read these.
+color0 = "#1c2536"
+color1 = "#e06c75"
+color2 = "#8fbf7f"
+color3 = "#e5c07b"
+color4 = "#5f87ff"
+color5 = "#b48ead"
+color6 = "#56b6c2"
+color7 = "#cdd9e5"
+color8 = "#3b4a66"
+color9 = "#f08a93"
+color10 = "#a6d796"
+color11 = "#f0d28e"
+color12 = "#82aaff"
+color13 = "#c9a6e0"
+color14 = "#7fd6e0"
+color15 = "#eaf2fb"
+
+# Derived colors for the Zed theme, computed from the values above (same rules as nekron):
+# darker = background x0.72, lighter = background +7% toward foreground,
+# muted = foreground 75% / background 25%, NN = alpha NN%.
+appearance = "dark"
+accent = "#5f87ff"
+background_darker = "#0a0e17"
+background_lighter = "#1c222f"
+foreground_muted = "#a4aebc"
+foreground_08 = "#d6e2f014"
+foreground_12 = "#d6e2f01e"
+foreground_18 = "#d6e2f02d"
+foreground_25 = "#d6e2f03f"
+foreground_35 = "#d6e2f059"
+accent_20 = "#5f87ff33"
+accent_40 = "#5f87ff66"
+color2_20 = "#8fbf7f33"
+color4_20 = "#5f87ff33"
+color5_20 = "#b48ead33"
+color6_20 = "#56b6c233"
+ensured_red = "#e06c75"
+ensured_red_20 = "#e06c7533"
+ensured_red_40 = "#e06c7566"
+ensured_green = "#8fbf7f"
+ensured_green_20 = "#8fbf7f33"
+ensured_green_40 = "#8fbf7f66"
+ensured_yellow = "#e5c07b"
+ensured_yellow_20 = "#e5c07b33"
+ensured_yellow_40 = "#e5c07b66"
+
+# Zed: ships its own generated theme (zed/theme.json.hbs -> ~/.config/zed/themes/dotter.json)
+zed_theme = "Adara"
+zed_generate_theme = true
+zed_ui_font_size = 16
+zed_buffer_font_size = 15
+
+# zsh-syntax-highlighting styles (full ZSH_HIGHLIGHT_STYLES values)
+syntax_accent = "fg=12"     # alias, builtin, precommand
+syntax_unknown = "fg=9"   # unknown-token
+syntax_keyword = "fg=blue"   # reserved-word, function
+syntax_command = "fg=153"   # command, hashed-command
+syntax_path = "fg=white"
+syntax_option = "fg=111"     # single/double hyphen options
+syntax_string = "fg=63"     # quotes, globbing
+syntax_variable = "fg=9" # dollar/back double-quoted

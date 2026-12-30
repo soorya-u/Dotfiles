@@ -1,0 +1,65 @@
+# fonts
+font-family = "{{font_family}}"
+font-style = Regular
+font-size = {{font_size}}
+
+# theme
+{{#if ghostty_theme}}
+theme = "{{ghostty_theme}}"
+{{/if}}
+{{#if background}}
+background = {{background}}
+{{/if}}
+{{#if foreground}}
+foreground = {{foreground}}
+{{/if}}
+{{#if color0}}
+palette = 0={{color0}}
+palette = 1={{color1}}
+palette = 2={{color2}}
+palette = 3={{color3}}
+palette = 4={{color4}}
+palette = 5={{color5}}
+palette = 6={{color6}}
+palette = 7={{color7}}
+palette = 8={{color8}}
+palette = 9={{color9}}
+palette = 10={{color10}}
+palette = 11={{color11}}
+palette = 12={{color12}}
+palette = 13={{color13}}
+palette = 14={{color14}}
+palette = 15={{color15}}
+{{/if}}
+
+# cursor
+{{#if cursor_color}}
+cursor-color = "{{cursor_color}}"
+{{/if}}
+cursor-style = block
+{{#if cursor_text}}
+cursor-text = "{{cursor_text}}"
+{{/if}}
+cursor-style-blink = true
+cursor-opacity = 0.65
+
+# selection
+{{#if selection_background}}
+selection-background = {{selection_background}}
+{{/if}}
+{{#if selection_foreground}}
+selection-foreground = {{selection_foreground}}
+{{/if}}
+
+# quick terminal
+quick-terminal-position = bottom
+
+# shell integration
+shell-integration = zsh
+shell-integration-features = no-cursor
+
+# keybindings
+keybind = performable:ctrl+c=copy_to_clipboard
+keybind = ctrl+v=paste_from_clipboard
+keybind = ctrl+r=reload_config
+keybind = ctrl+j=toggle_quick_terminal

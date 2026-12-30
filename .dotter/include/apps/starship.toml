@@ -1,0 +1,2 @@
+[starship.files]
+"starship/starship.toml.hbs" = { target = "~/.config/starship.toml", type = "template" }
