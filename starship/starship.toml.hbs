@@ -1,7 +1,7 @@
 add_newline = true
 command_timeout = 1000
 format = """
-[╭╴](238)[{{ os_symbol }} ]({{ primary_color }})$directory$git_branch$git_status{{#each languages}}${{this}}{{/each}}${custom.gh}
+[╭╴](238)[{{ os_symbol }} ]({{ primary_color }})$directory$git_branch$git_status{{#each languages}}${{this}}{{/each}}${env_var.PROMPT_GH_USER}
 [╰─](238)$character"""
 
 [character]
@@ -164,16 +164,7 @@ detect_folders = ['']
 style = '214'
 disabled = false
 
-[custom.gh]
-{{#if dotter.windows}}
-command = '%USERPROFILE%\.dotfiles\scripts\windows\gh-user.cmd'
-shell = ["cmd", "/d", "/c"]
-use_stdin = false
-{{else}}
-command = "grep 'user:' ~/.config/gh/hosts.yml | head -n1 | awk '{print $2}'"
-{{/if}}
-when = true
+[env_var.PROMPT_GH_USER]
 style = '15'
 symbol = '󰊤 '
-format = '[\[$symbol($output)\]]($style)'
-require_repo = true
+format = '[\[$symbol($env_value)\]]($style)'
